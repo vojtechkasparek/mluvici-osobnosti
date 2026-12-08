@@ -298,4 +298,4 @@ Za kritérium splněné jen zčásti dostaneš část bodů.
 - Role místo „každý všechny tři zdroje“: méně přetížení, triangulace je skutečný rozhovor tří různých zdrojů, stačí jeden počítač na skupinu. Krok „Dohledejte“ ve stanici 11 dává každému možnost sáhnout i po jiném zdroji.
 - Ukázkové řádky jsou o Bedřichu Smetanovi (není mezi losovanými). Ve stanici 10 ukázka schválně ukazuje rozpor (blog uvádí 1842).
 - AI pilot je zároveň zapisovatel: u počítače sedí celý den, takže píše do Dokumentu všechno, co se kopíruje do AI nebo z ní.
-- Reflexe (stanice 16) běží v AhaSlides, otázky jsou v metodice.
+- Reflexe (stanice 16) běží v Mentimetru, otázky jsou v metodice.

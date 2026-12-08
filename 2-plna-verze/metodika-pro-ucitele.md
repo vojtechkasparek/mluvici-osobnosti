@@ -13,7 +13,7 @@
 | Pro koho | střední škola, 2. ročník (funguje i pro učňovské obory); 18 žáků v šesti trojicích |
 | Předměty | čeština (hlas osobnosti, text) a ekonomie nebo základy společenských věd (pojmy); informatika (AI, zdroje) |
 | Čas | jeden den: asi 4 hodiny 10 minut práce, oběd, 45 minut na promítání a reflexi |
-| Technika | 1 počítač na skupinu, bezplatný chatbot (Gemini nebo ChatGPT), Google Disk, mobily na AhaSlides, projektor; učitel: účet na D-ID |
+| Technika | 1 počítač na skupinu, bezplatný chatbot (Gemini nebo ChatGPT), Google Disk, mobily na Mentimeter, projektor; učitel: účet na D-ID |
 | Výstup | šest krátkých videí, ve kterých osobnost z bankovky mluví o sobě a vysvětluje svůj pojem |
 
 ## Proč to dělat
@@ -91,7 +91,7 @@ Proč role, a ne „každý všechno“: tři zdroje na jednoho žáka za hodinu
 | 14 | Poslední slovo máte vy | 👥 · 20 | přečtou text nahlas, opraví, co nesedí, doladí, aby dobře zněl | jedna věta, která se špatně vyslovuje, a jak ji přepsat | žádná úprava je taky v pořádku; text musí být v Dokumentu před obědem |
 | — | Oběd | — | učitel zkontroluje texty a vyrobí videa v D-ID | — | počítej asi 5 minut na video |
 | 15 | Promítání videí | 👥 · 30 | díváme se a mluvíme o tom, co se povedlo a kde AI chybovala | — | teprve tady prozraď, že jeden článek byl podvržený schválně |
-| 16 | Reflexe | 👤 · 15 | odpovídají na mobilu v AhaSlides | — | nehodnotí se |
+| 16 | Reflexe | 👤 · 15 | odpovídají na mobilu v Mentimetru | — | nehodnotí se |
 
 **Triangulace u tabule (stanice 11).** Nakresli trojúhelník: v rozích kniha, článek, AI se stránkou, bokem lísteček. Fakt doprostřed. „Fakt platí, když k němu vedou aspoň dvě čáry z různých rohů.“ Pak dvě pasti: dva články, které opisují jeden od druhého, nejsou dva zdroje; a AI, která cituje právě ten článek, taky ne.
 
@@ -119,7 +119,7 @@ Hotová PDF k tisku jsou ve složce [tisk](tisk/), články ve složce [clanky](
 | Kdy | Co |
 |---|---|
 | týden předem | rozdělit třídu do šesti trojic; objednat knihy z knihovny (2 na skupinu); vyzkoušet D-ID (portrét, český hlas, délka, kredity, čas na video) |
-| 2–3 dny předem | vytisknout materiály; na Disku složka se šesti složkami skupin a Dokumentem skupiny v každé (předlohy v `tisk/dokumenty/`, návod v [tisk](tisk/)); připravit AhaSlides |
+| 2–3 dny předem | vytisknout materiály; na Disku složka se šesti složkami skupin a Dokumentem skupiny v každé (předlohy v `tisk/dokumenty/`, návod v [tisk](tisk/)); připravit Mentimeter |
 | den předem | ověřit fakta na lístečcích; obálky skupin; **odkaz na Disk uložit do souboru ve Wordu a flashkou nahrát do všech počítačů** (osvědčilo se, žáci se dostanou na Disk bez opisování odkazu) |
 | ráno | rozlepit lístečky po třídě; stoly 1–6; na plátně klikací mapa dráhy (`tisk/mapa-drahy.html`, otevřít v prohlížeči) |
 
@@ -137,7 +137,7 @@ Celkem 30 bodů: 18 za vlastní práci (list role), 12 za skupinu (sešit a Doku
 
 Převod: 27–30 = 1 · 23–26 = 2 · 18–22 = 3 · 12–17 = 4 · 0–11 = 5. Za kritérium splněné zčásti část bodů. Jedna známka může jít do obou předmětů týmové výuky.
 
-## Reflexe v AhaSlides
+## Reflexe v Mentimetru
 
 Tempo řídí učitel, žáci anonymně, výsledky až po odeslání.
 
