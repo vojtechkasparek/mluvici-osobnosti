@@ -8,7 +8,7 @@ Osobnost, pojem a pět vodících otázek pro každou skupinu (3 o osobnosti, 2 
 
 Otázky o osobnosti kopírují kostru textu pro avatara (kdo a kdy, čím se proslavil, proč je na bankovce); druhá otázka o pojmu chce příklad z dneška. Pod vodícími otázkami mají tabulky ještě volné řádky „Můj objev“, kam žák zapíše, co ho samo zaujalo.
 
-**Chcete jiné osobnosti nebo jiný předmět?** Tady začněte. Postup najdete v [3-do-vlastniho-predmetu](../../3-do-vlastniho-predmetu/idea-file.md).
+**Chcete jiné osobnosti nebo jiný předmět?** Tady začněte. Postup najdete v [do-vlastniho-predmetu](../../do-vlastniho-predmetu/idea-file.md).
 
 ## Skupina 1
 - osobnost: Karel IV.

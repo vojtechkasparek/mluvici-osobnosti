@@ -11,8 +11,8 @@ Chcete projekt převést do svého předmětu? AI vám s tím pomůže. Stačí 
 
 | Vždycky | Podle toho, co chystáte |
 |---|---|
-| `AGENTS.md` (instrukce pro AI) | krátká verze: složka `1-vanilla` (stačí soubory `.md`) |
-| složka `3-do-vlastniho-predmetu` (soubor `idea-file.md`) | plná verze: `2-plna-verze/metodika-pro-ucitele.md` a podle potřeby soubory ze složky `2-plna-verze/materialy` |
+| `AGENTS.md` (instrukce pro AI, v hlavní složce) | vytiskni a uč: `list-ucitele.md` a `sesit-zaka.md` z této složky |
+| `idea-file.md` (z této složky) | celodenní verze: `celodenni-verze/metodika-pro-ucitele.md` a podle potřeby soubory ze složky `celodenni-verze/materialy` |
 
 Méně je víc. Když AI dáte všechno, ztrácí se v tom. Začněte s `AGENTS.md`, `idea-file.md` a jednou metodikou.
 
@@ -57,21 +57,21 @@ Jsem učitel/ka střední školy. Učím [předmět] v [ročník a obor].
 V souborech máš projekt Mluvící osobnosti. Řiď se instrukcemi v AGENTS.md.
 
 Chci projekt převést do svého předmětu.
-- Čas: [2–3 hodiny / celý den]
+- Čas: [tři vyučovací hodiny / celý den]
 - Vybavení: [kolik počítačů, mobily, internet]
 - Počet žáků: [počet], skupiny po [2 / 3]
 
 Nejdřív se mě zeptej na to, co ti ještě chybí. Pak mi navrhni
-páry osobnost–pojem z mého předmětu a ke každému jednou větou,
-proč se k sobě hodí. Fakta, která uvedeš, označ jako „ověřit“.
+osobnosti z mého předmětu (jednu na trojici) a ke každé jednou větou,
+proč se do předmětu hodí. Fakta, která uvedeš, označ jako „ověřit“.
 ```
 
 ## Co od AI čekat
 
-- Nejdřív se doptá, pak navrhne páry osobnost–pojem.
-- Na vaši žádost napíše vodící otázky, upraví auditní tabulku a hodnocení a vyrobí pracovní list.
+- Nejdřív se doptá, pak navrhne osobnosti (v celodenní verzi páry osobnost–pojem).
+- Na vaši žádost napíše vodící otázky, upraví kartu faktu a hodnocení a vyrobí sešit žáka.
 - Fakta o osobnostech si vždy ověřte. AI se umí splést stejně sebejistě, jako to v projektu zažijí žáci.
 
 ## Pro pokročilé: agent v rozbalené složce
 
-Pracujete s nástroji jako Claude Code, Cursor nebo jiný agent pro práci se soubory? Otevřete v nich rozbalenou složku. Většina agentů si soubor `AGENTS.md` přečte sama. Když ne, napište mu na začátek „Přečti si AGENTS.md“. Materiály pro váš předmět uloží do nové podsložky. Stačí napsat třeba: „Převeď krátkou verzi do dějepisu pro 1. ročník gymnázia.“
+Pracujete s nástroji jako Claude Code, Cursor nebo jiný agent pro práci se soubory? Otevřete v nich rozbalenou složku. Většina agentů si soubor `AGENTS.md` přečte sama. Když ne, napište mu na začátek „Přečti si AGENTS.md“. Materiály pro váš předmět uloží do nové podsložky. Stačí napsat třeba: „Převeď sadu vytiskni a uč do dějepisu pro 1. ročník gymnázia.“

@@ -2,7 +2,7 @@
 
 **Projektový den o důvěryhodných zdrojích a umělé inteligenci pro střední školy · metodika pro učitele**
 
-*Stejný text k tisku: [metodika-pro-ucitele.pdf](metodika-pro-ucitele.pdf). Krátká verze na 2–3 hodiny bez přípravy: [1-vanilla](../1-vanilla/).*
+*Stejný text k tisku: [metodika-pro-ucitele.pdf](metodika-pro-ucitele.pdf). Kratší verze na tři vyučovací hodiny („vytiskni a uč“): [hlavní stránka projektu](../README.md).*
 
 > **V kostce:** Šest trojic zjistí fakta o osobnosti z české bankovky a o jednom ekonomickém pojmu: každý žák z jiného zdroje (kniha, články, AI). Zdroje prověří, fakta porovnají a nechají jen ta, která potvrdí dva různé zdroje. Z nich s AI napíšou krátký text, ve kterém osobnost sama promluví. O obědě z něj učitel vyrobí video s mluvícím avatarem a odpoledne si ho třída promítne.
 >
@@ -110,7 +110,7 @@ Hotová PDF k tisku jsou ve složce [tisk](tisk/), články ve složce [clanky](
 | Archy na lístečky | 1 na skupinu | A4 na šířku, barevně (`tisk/00-evokace-…`) |
 | Obaly sad, kartičky do obálek | podle potřeby | obal na každou sadu: co je uvnitř, kdy to přijde na řadu, co s tím (`tisk/06-obaly-sad.pdf`, kartičky v `tisk/00-evokace-…`) |
 | Dokument skupiny | 1 na skupinu | Google Dokument na Disku, netiskne se (předlohy v `tisk/dokumenty/`) |
-| Klíč k chybným článkům | pro učitele | netiskne se žákům ([klíč](clanky/klic-pro-ucitele.md)) |
+| Klíč k chybným článkům | pro učitele | netiskne se žákům; klíč posílá autor učitelům na vyžádání ([kontakt](https://www.vojtechkasparek.cz/kontakt)) |
 
 **Čísla v článcích** odpovídají stavu ke dni přípravy (listopad 2026) a časem zestárnou. Pro průběh dne to nevadí: jde o práci se zdroji, ne o aktuální číslo. Kdo chce, dohledá si aktuální údaje na stránkách ČSÚ, ČNB nebo Ministerstva financí a v článku je opraví.
 

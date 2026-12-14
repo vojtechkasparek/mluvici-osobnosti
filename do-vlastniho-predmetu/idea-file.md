@@ -10,16 +10,16 @@ Video je odměna, ne cíl. Cílem je, aby žák u každé informace věděl, odk
 
 ## Odkud projekt je
 
-Projekt vznikl na základní škole pro dějepis v 9. ročníku (osobnosti vědy a techniky přelomu 19. a 20. století). Pro střední školu ho přepracoval Vojtěch Kašpárek a v listopadu 2026 ho odučil ve 2. ročníku oboru autotronik, týmově s učitelkou češtiny. Vzorový příklad: osobnosti z českých bankovek a ekonomické pojmy.
+Projekt vznikl na základní škole pro dějepis v 9. ročníku (osobnosti vědy a techniky přelomu 19. a 20. století). Pro střední školu ho přepracoval Vojtěch Kašpárek a v listopadu 2026 ho odučil ve 2. ročníku oboru autotronik, týmově s učitelkou češtiny (vzorový příklad: osobnosti z českých bankovek a ekonomické pojmy). V prosinci 2026 ho v další třídě samostatně odučila kolegyně. Z obou běhů vznikla sada „vytiskni a uč“.
 
-Na střední škole má projekt dvě podoby:
+Projekt má dvě podoby:
 
-- **Krátká verze (vanilla), 2–3 hodiny,** bez přípravy materiálů. Žáci hledají na internetu a s chatbotem, všechno zapisují do jedné auditní tabulky. Podrobně: [1-vanilla](../1-vanilla/metodika-vanilla.md).
-- **Plná verze, celý den.** Role ve skupině, vytištěné články (jeden z nich schválně chybný), lov lístečků, sešit skupiny se 16 stanicemi. Podrobně: [2-plna-verze](../2-plna-verze/metodika-pro-ucitele.md).
+- **Vytiskni a uč, tři vyučovací hodiny (hlavní verze).** Jen osobnost, bez pojmu. Každý žák má svůj sešit a do karet faktů zapisuje, kde fakt našel a proč stránce věří. Podrobně: [list učitele](list-ucitele.md), [sešit žáka](sesit-zaka.md).
+- **Celodenní verze, projektový den.** Osobnost a pojem z předmětu, role ve skupině, vytištěné články (jeden z nich schválně chybný), lov lístečků, sešit skupiny se 16 stanicemi. Podrobně: [celodenní verze](../celodenni-verze/metodika-pro-ucitele.md).
 
 ## Pro koho
 
-Pro učitele střední školy, kteří chtějí stejnou kostru použít ve svém předmětu: v dějepisu, fyzice, literatuře, ekonomii, odborných předmětech i na učňovských oborech. Krátká verze je vhodná i pro učitele, kteří si na techniku moc nevěří. Jediná technická část je výroba videa.
+Pro učitele střední školy, kteří chtějí stejnou kostru použít ve svém předmětu: v dějepisu, fyzice, literatuře, ekonomii, odborných předmětech i na učňovských oborech. Verze vytiskni a uč je psaná pro učitele, který s AI zatím moc nepracuje. Jediná technická část je výroba videa.
 
 ## Co projekt řeší
 
@@ -33,9 +33,9 @@ Pro učitele střední školy, kteří chtějí stejnou kostru použít ve svém
 
 1. **Ověřený fakt = dva různé zdroje.** Dva weby, které opisují jeden od druhého, nejsou dva zdroje. AI, která cituje právě ten web, taky ne.
 2. **Odpověď AI platí, až když k ní žák dohledá a prověří zdroj.** Odpověď AI je stopa, ne důkaz. Žák otevře stránku, ověří, že tam stojí totéž, a zapíše ji jako web, ne jako „AI“.
-3. **Auditní tabulka.** U každého faktu: fakt · odkud · kdo za zdrojem stojí · datum · věřím? · druhý zdroj. V plné verzi je tabulka rozdělená do listů rolí a sešitu, ale princip je stejný.
+3. **Karta faktu.** U každého faktu: co jsem zjistil (svými slovy) · kde jsem to našel (stránka a název článku) · kdo za stránkou stojí a kdy to vyšlo · věřím? protože… · kde jsem to našel podruhé. V celodenní verzi je karta rozdělená do listů rolí a sešitu skupiny, princip je stejný.
 4. **Prověrka zdroje.** Čtyři otázky: Kdo to napsal? Kde to vyšlo? Kdy to vyšlo? Odkud to ví?
-5. **Text pro avatara jen z ověřených faktů,** v první osobě, zhruba 10 vět, v pevném pořadí: kdo jsem → čím jsem se proslavil → proč jsem důležitý → co je náš pojem → příklad z dneška → rozloučení. Osobnost mluví jako host z minulosti, který se dívá na dnešek.
+5. **Text pro avatara jen z ověřených faktů,** v první osobě, zhruba 10 vět, v pevném pořadí: kdo jsem → čím jsem se proslavil → proč jsem důležitý → (co je náš pojem → příklad z dneška, jen když projekt pojem má) → rozloučení. Osobnost mluví jako host z minulosti, který se dívá na dnešek.
 6. **Hodnotí se cesta, ne video.** Body jsou za fakta, zdroje, jejich prověrku a za text. Video se nehodnotí.
 7. **Video vyrábí učitel,** ne žáci (účet, kredity, kontrola textu před vložením).
 
@@ -44,13 +44,13 @@ Pro učitele střední školy, kteří chtějí stejnou kostru použít ve svém
 | Zůstává vždycky | Měníte podle předmětu |
 |---|---|
 | pravidlo dvou různých zdrojů | osobnost (vědec, spisovatel, panovník, sportovec, vynálezce…) |
-| auditní tabulka a prověrka zdroje | pojem, který osobnost vysvětlí (fyzikální zákon, literární směr, ekonomický pojem, technický princip…) |
-| odpověď AI platí jen s ověřeným zdrojem | vodící otázky: 3 o osobnosti, 2 o pojmu |
+| karta faktu a prověrka zdroje | pojem, který osobnost vysvětlí, jako nástavba (fyzikální zákon, literární směr, ekonomický pojem, technický princip…) |
+| odpověď AI platí jen s ověřeným zdrojem | vodící otázky: 3 o osobnosti, s pojmem 2 navíc |
 | text v první osobě, asi 10 vět, pevné pořadí | příklad z dneška na konci textu |
 | hodnotí se cesta, video vyrábí učitel | zdroje (knihy, články, weby) |
-| promítání videí na konci | délka (2–3 hodiny, nebo celý den), počet žáků ve skupině |
+| promítání videí na konci | délka (tři hodiny, nebo celý den), počet žáků ve skupině |
 
-## Vzorový příklad: bankovky a ekonomie
+## Vzorový příklad celodenní verze: bankovky a ekonomie
 
 | Skupina | Osobnost | Pojem |
 |---|---|---|
@@ -61,11 +61,11 @@ Pro učitele střední školy, kteří chtějí stejnou kostru použít ve svém
 | 5 | Ema Destinnová (2 000 Kč) | DPH a daň z příjmů |
 | 6 | T. G. Masaryk (5 000 Kč) | státní rozpočet a státní dluh |
 
-Vodící otázky pro skupinu 3: Kdy a kde Božena Němcová žila? Čím se proslavila? Proč je na pětisetkorunové bankovce? Co je inflace a jaká byla v Česku naposledy? Jak inflace dopadne na nákup v obchodě? Všech šest sad otázek je v [otázkách na míru](../2-plna-verze/materialy/otazky-na-miru.md).
+Vodící otázky pro skupinu 3: Kdy a kde Božena Němcová žila? Čím se proslavila? Proč je na pětisetkorunové bankovce? Co je inflace a jaká byla v Česku naposledy? Jak inflace dopadne na nákup v obchodě? Všech šest sad otázek je v [otázkách na míru](../celodenni-verze/materialy/otazky-na-miru.md).
 
 Proč to funguje: osobnost dá pojmu tvář a příběh, pojem dá osobnosti důvod mluvit o dnešku. Medailonek je zhruba ze 60 % o osobnosti a ze 40 % o pojmu.
 
-## Role ve skupině (plná verze)
+## Role ve skupině (celodenní verze)
 
 | Role | Zdroj | Co dělá navíc |
 |---|---|---|
@@ -77,20 +77,20 @@ Každý pracuje se svým zdrojem do hloubky. Porovnání ve skupině je pak skut
 
 ## Průběh
 
-**Krátká verze:** zadání (10 min) → jak poznat dobrý web (10–15 min) → hledání a zápis do auditní tabulky (35–50 min) → ověřeno 2× (15–20 min) → text pro avatara (25–30 min) → odeslání textu učiteli přes elektronickou žákovskou → videa a krátký rozhovor.
+**Vytiskni a uč:** proč to děláme (10 min) → jak poznat důvěryhodnou stránku (10 min) → moje fakta, každý sám (25 min) → ověřeno dvakrát (15 min) → text pro osobnost s AI (20 min) → odeslání (10 min) → mezi hodinami učitel vyrobí videa → promítání a otázka nahlas → co si odnášíme (10 min).
 
-**Plná verze:** start a lov lístečků → důvěryhodný zdroj (expertní texty, vlastní kritéria) → každý svůj zdroj a prověrka → společná fakta (kde to nesedí, ověřeno 2×) → hlas osobnosti z dobového textu a zadání pro AI → oběd, učitel vyrobí videa → promítání a reflexe.
+**Celodenní verze:** start a lov lístečků → důvěryhodný zdroj (expertní texty, vlastní kritéria) → každý svůj zdroj a prověrka → společná fakta (kde to nesedí, ověřeno 2×) → hlas osobnosti z dobového textu a zadání pro AI → oběd, učitel vyrobí videa → promítání a reflexe.
 
 ## Co je potřeba
 
-- Krátká verze: počítač nebo mobil pro skupinu, internet, bezplatný chatbot, vytištěný pracovní list (2 strany).
-- Plná verze navíc: 1 počítač na skupinu, Google Disk, knihy z knihovny (2 na skupinu), vytištěné materiály, mobily na reflexi, projektor.
+- Vytiskni a uč: telefon nebo počítač s internetem pro každého žáka, bezplatný chatbot, vytištěný sešit (4 strany pro každého), projektor.
+- Celodenní verze navíc: 1 počítač na skupinu, Google Disk, knihy z knihovny (2 na skupinu), vytištěné materiály, mobily na reflexi, projektor.
 - Učitel: účet v nástroji na mluvící avatary (v realizaci D-ID). Nástroje, ceny a kredity se mění, ověřte si je před přípravou. Fotky skutečných lidí tyto nástroje často odmítají, funguje malba nebo kresba.
 
 ## Cesta učitele
 
 1. **Přizpůsobit.** Vybrat osobnosti a pojmy, napsat vodící otázky, rozhodnout délku a variantu.
-2. **Připravit.** Pracovní list nebo sešit, zdroje, účet na avatary, rozdělení do skupin. Výstup: seznam hotových a chybějících věcí.
+2. **Připravit.** Sešit, zdroje, účet na avatary, rozdělení do skupin. Výstup: seznam hotových a chybějících věcí.
 3. **Odučit.** Jít krok po kroku, u každého kroku ukázat jeden vzorový řádek.
 4. **Zhodnotit.** Co fungovalo, co upravit příště.
 

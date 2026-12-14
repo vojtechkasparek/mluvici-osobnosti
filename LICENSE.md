@@ -14,7 +14,7 @@ Plné znění licence: https://creativecommons.org/licenses/by/4.0/deed.cs
 
 ## Výňatky z Wikipedie: CC BY-SA 4.0
 
-Články ze složky `2-plna-verze/clanky`, u kterých je jako web uvedena Wikipedie, jsou zkrácené výňatky z české Wikipedie (staženo 24. 11. 2026). Autoři: přispěvatelé Wikipedie. Licence **Creative Commons Uveďte původ – Zachovejte licenci 4.0 (CC BY-SA 4.0)**. Zdroj a adresa jsou uvedené u každého článku. Upravené verze těchto výňatků musíte šířit pod stejnou licencí.
+Články ze složky `celodenni-verze/clanky`, u kterých je jako web uvedena Wikipedie, jsou zkrácené výňatky z české Wikipedie (staženo 24. 11. 2026). Autoři: přispěvatelé Wikipedie. Licence **Creative Commons Uveďte původ – Zachovejte licenci 4.0 (CC BY-SA 4.0)**. Zdroj a adresa jsou uvedené u každého článku. Upravené verze těchto výňatků musíte šířit pod stejnou licencí.
 
 Plné znění licence: https://creativecommons.org/licenses/by-sa/4.0/deed.cs
 

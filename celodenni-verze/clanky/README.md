@@ -1,6 +1,6 @@
 # Články pro Lovce článků
 
-*Pro učitele.* Každá skupina dostane čtyři vytištěné články o své osobnosti a svém pojmu. Tři jsou skutečné, jeden je chybný. Chybný napsala AI se záměrnými chybami. Který to je, najdete v [klíči pro učitele](klic-pro-ucitele.md). Žákům to předem neříkejte.
+*Pro učitele.* Každá skupina dostane čtyři vytištěné články o své osobnosti a svém pojmu. Tři jsou skutečné, jeden je chybný. Chybný napsala AI se záměrnými chybami. Který to je, najdete v klíči pro učitele. Ten v repozitáři není, aby ho nenašli žáci; autor ho posílá učitelům na vyžádání ([kontakt](https://www.vojtechkasparek.cz/kontakt)). Žákům to předem neříkejte.
 
 | Skupina | Soubor |
 |---|---|
@@ -19,6 +19,6 @@
 
 ## Na co si dát pozor
 
-- Čísla v článcích jsou ke 24. 11. 2026 a časem zestárnou. Pro průběh dne to nevadí, jde o práci se zdroji. Když vytisknete aktuální stránky, opravte si čísla v [klíči](klic-pro-ucitele.md).
+- Čísla v článcích jsou ke 24. 11. 2026 a časem zestárnou. Pro průběh dne to nevadí, jde o práci se zdroji. Když vytisknete aktuální stránky, opravte si čísla v klíči.
 - Weby chybných článků jsou vymyšlené. Proto u nich adresa není odkaz.
 - Texty z Wikipedie jsou zkrácené a smí se šířit pod licencí CC BY-SA 4.0. Zdroj je uvedený pod každým z nich.

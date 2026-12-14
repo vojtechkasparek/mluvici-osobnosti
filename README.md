@@ -1,63 +1,43 @@
-# Mluvící osobnosti z bankovek
+# Mluvící osobnosti
 
-**Projektová výuka pro střední školy: žáci ověřují zdroje, pracují s AI a nechají promluvit osobnost z minulosti.**
+**Projekt na tři vyučovací hodiny do libovolného předmětu. Žáci hledají fakta o osobnosti, každý fakt ověří na dvou různých stránkách a z ověřených faktů s pomocí AI napíšou text, kterým osobnost promluví z videa.**
 
-Žáci zjistí fakta o osobnosti z české bankovky a o jednom ekonomickém pojmu. Každý fakt ověří ve dvou různých zdrojích. Z ověřených faktů s pomocí AI napíšou krátký text, ze kterého učitel vyrobí video s mluvícím avatarem.
+**Video se nehodnotí. Body jdou za cestu k němu.** Proč: článek [Nehodnoť výstup, ale cestu k němu](https://www.vojtechkasparek.cz/blog/nehodnot-vystup-ale-cestu-k-nemu).
 
-Ukázkové video: [ODKAZ NA VIDEO]
+## Vytiskni a uč
 
-Celý příběh projektu a co z něj plyne: [ODKAZ NA ČLÁNEK]
+| Soubor | Pro koho | Co s ním |
+|---|---|---|
+| [2-list-ucitele.pdf](2-list-ucitele.pdf) | vy | začněte tady: průběh krok za krokem, hodnocení, návod na video a co připravit |
+| [1-sesit-zaka.pdf](1-sesit-zaka.pdf) | každý žák | 4 strany, oboustranně, pro každého jeden |
+| [3-vzorova-karta-k-promitnuti.pdf](3-vzorova-karta-k-promitnuti.pdf) | celá třída | promítnete ve 2. kroku |
+| ukázkové video | celá třída | Božena Němcová, dvě minuty, ve [složce na Google Disku](https://drive.google.com/drive/folders/124aL-CzrDr41ZVDXPGQX3yt7ja9AELmk) |
 
-## Pro koho to je
+Celou sadu i s videem najdete také ve [složce na Google Disku](https://drive.google.com/drive/folders/124aL-CzrDr41ZVDXPGQX3yt7ja9AELmk). Z GitHubu nemusíte stahovat nic.
 
-- Pro učitele středních škol, i učňovských oborů.
-- Vzorový příklad je pro češtinu a ekonomii (nebo základy společenských věd). Kostra ale funguje v jakémkoli předmětu.
-- Vyzkoušeno v listopadu 2026 ve 2. ročníku oboru autotronik.
+**Co budete potřebovat:** tři vyučovací hodiny (dvě na práci, třetí na finále), žáky v trojicích s telefonem nebo počítačem, projektor a účet v aplikaci na mluvící portréty (návod je v listu učitele). Video vyrábíte vy, ne žáci.
 
-## Jak všechno stáhnout
+**Učili jste podle sady?** Napište mi v [krátkém dotazníku](https://tally.so/r/Gerx6o), jak to dopadlo.
 
-Nahoře na této stránce klikněte na zelené tlačítko **Code** a pak na **Download ZIP**. Stáhne se celý projekt v jednom souboru.
+## Chcete víc
 
-## Tři cesty
+**Celodenní verze** pro projektový den: osobnost a pojem z předmětu, role ve skupině, vytištěné články a mezi nimi jeden schválně chybný. Vzorový příklad jsou osobnosti z českých bankovek a ekonomické pojmy. Metodika, materiály k tisku a články: [celodenni-verze](celodenni-verze/). Klíč k chybným článkům v repozitáři není, aby ho nenašli žáci; učitelům ho pošlu na vyžádání ([kontakt](https://www.vojtechkasparek.cz/kontakt)).
 
-### 1. Krátká verze: 2–3 hodiny, bez přípravy
+**Do vlastního předmětu s AI.** Dáte AI pár souborů a jedno zadání a ona navrhne osobnosti, upraví hodnocení a připraví sešit pro váš předmět. Návod krok za krokem: [do-vlastniho-predmetu/JAK-NAPOJIT-NA-AI.md](do-vlastniho-predmetu/JAK-NAPOJIT-NA-AI.md). Instrukce pro AI: [AGENTS.md](AGENTS.md).
 
-Žáci hledají na internetu a s chatbotem. Každý fakt zapíšou do jedné tabulky, ve které je i zdroj a jeho prověrka. Nemusíte chystat články ani složky na Disku. Stačí vytisknout pracovní list. V materiálech se jí říká *vanilla*, tedy základní verze.
+**Stažení všeho najednou:** nahoře na této stránce zelené tlačítko **Code** a pak **Download ZIP**.
 
-- Metodika: [1-vanilla/metodika-vanilla.pdf](1-vanilla/metodika-vanilla.pdf) (nebo [k přečtení online](1-vanilla/metodika-vanilla.md))
-- Pracovní list pro žáky: [1-vanilla/pracovni-list.pdf](1-vanilla/pracovni-list.pdf)
+## Odkud projekt je
 
-### 2. Plná verze: celý projektový den
-
-Šest trojic, každý žák má svou roli a svůj zdroj (kniha, vytištěné články, AI). Mezi články je jeden schválně chybný. Žáci ho odhalí porovnáním zdrojů. Všechno je připravené k tisku.
-
-- Metodika: [2-plna-verze/metodika-pro-ucitele.pdf](2-plna-verze/metodika-pro-ucitele.pdf) (nebo [k přečtení online](2-plna-verze/metodika-pro-ucitele.md))
-- Materiály k tisku: [2-plna-verze/tisk](2-plna-verze/tisk/)
-- Články a klíč k chybným článkům: [2-plna-verze/clanky](2-plna-verze/clanky/)
-- Zdrojové texty materiálů (když je chcete upravit): [2-plna-verze/materialy](2-plna-verze/materialy/)
-
-### 3. Převést do vlastního předmětu s AI
-
-Osobnost a pojem si vyměníte za svůj předmět, kostra zůstane. Pomůže vám s tím AI: dáte jí pár souborů a jedno zadání a ona navrhne osobnosti, otázky a pracovní list.
-
-- Návod krok za krokem: [JAK-NAPOJIT-NA-AI.md](JAK-NAPOJIT-NA-AI.md)
-- Popis kostry a vyměnitelných částí: [3-do-vlastniho-predmetu/idea-file.md](3-do-vlastniho-predmetu/idea-file.md)
-- Instrukce pro AI: [AGENTS.md](AGENTS.md)
-
-## Co vytisknout
-
-| Cesta | Co tisknout |
-|---|---|
-| Krátká verze | pracovní list (2 strany A4) pro každou skupinu |
-| Plná verze | sešity skupin, listy rolí, expertní texty, ukázky textu, lístečky, obaly a články. Kolik čeho, najdete v metodice v části Materiály. Texty z ČNB, ČSÚ, Ministerstva financí a Finanční správy si vytisknete přímo z jejich webů ([proč](2-plna-verze/clanky/README.md)). |
-
-K oběma cestám potřebujete účet v nástroji na mluvící avatary (my jsme použili D-ID). Video vyrábí učitel, ne žáci.
+Celodenní verzi jsem odučil v listopadu 2026 ve 2. ročníku oboru autotronik, týmově s učitelkou češtiny. V prosinci 2026 projekt v další třídě samostatně odučila kolegyně. Z obou běhů vznikla sada „vytiskni a uč“.
 
 ## Autor a poděkování
 
 Autor středoškolské verze: **Vojtěch Kašpárek**, ve spolupráci s učitelkou češtiny.
 
 Projekt vychází z projektu „Technický a vědecký pokrok na přelomu 19. a 20. století“ (Mluvící osobnosti) ze ZŠ a MŠ Loděnice, který vznikl v rámci projektu DIGIakce Národního pedagogického institutu ČR. Autoři původního projektu: V. Kašpárek, L. Zámečníková a J. Čeleda. Děkujeme.
+
+Starší podoba repozitáře se třemi cestami (včetně krátké verze „vanilla“) zůstává v historii pod značkou `tri-cesty-2026-12`.
 
 ## Licence
 
