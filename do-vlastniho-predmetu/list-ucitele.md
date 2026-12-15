@@ -92,6 +92,8 @@ Dopředu oznamte i to, že video se nehodnotí. Pak rozdělíte trojice a každ�
 
 **Vy:** řeknete, kterou AI použít. Nejsnazší je ChatGPT na adrese [**chatgpt.com**](https://chatgpt.com): běží v počítači i v telefonu, česky a bez přihlášení. Má škola vlastní AI? Použijte ji. Skupině stačí jedno zařízení, stranu 4 sešitu vyplňuje za skupinu jeden zapisovatel.
 
+**Věk žáků.** ChatGPT je podle podmínek od 13 let a do 18 let se svolením rodičů. Když svolení nemáte, zadání napsané v sešitu vložíte do AI vy na svém počítači a hotový text skupině vrátíte. Fakta pak žáci hledají jen ve vyhledávači. Body zůstávají stejné.
+
 **Proč v sešitu není hotové zadání pro AI:** stejné zadání dává velmi podobné texty. Sešit proto říká jen pět věcí, které v zadání nesmí chybět. Přesné znění zadání si skupina píše sama. Tento úkol zároveň ukazuje, jak jde zadání pro AI strukturovat.
 
 **Na co dát pozor:** AI si ráda přidá věci, které na kartách nejsou. Co skupina nemá ověřené, musí z textu ven.
@@ -202,6 +204,6 @@ Chcete jistotu? Zkuste si rovnou vytvořit jedno video, zabere pět minut. A roz
 
 ## Napište mi, jak to dopadlo 🙂
 
-Učili jste podle této metodiky? Dejte mi vědět, zabere to 3 minuty: [**tally.so/r/Gerx6o**](https://tally.so/r/Gerx6o) nebo QR kód vpravo. Nejvíc mě zajímá, kde jste se vy nebo žáci zasekli. Projekt jsem zpracoval i jako celodenní projektovou výuku. Ta i návod, jak projekt převést do vlastního předmětu, jsou tady: [**github.com/vojtechkasparek/mluvici-osobnosti**](https://github.com/vojtechkasparek/mluvici-osobnosti)
+Učili jste podle této metodiky? Dejte mi vědět, zabere to minutu: [**tally.so/r/Gerx6o**](https://tally.so/r/Gerx6o) nebo QR kód vpravo. Nejvíc mě zajímá, kde jste se vy nebo žáci zasekli. Hned po odeslání dostanete soubor „Hodnoť cestu, ne výstup“, se kterým v chatbotu přestavíte vlastní zadání. Celodenní verze projektu a návod, jak ho převést do vlastního předmětu, jsou tady: [**github.com/vojtechkasparek/mluvici-osobnosti**](https://github.com/vojtechkasparek/mluvici-osobnosti)
 
 *Autor: Vojtěch Kašpárek · prosinec 2026*
